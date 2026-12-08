@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diyabet Risk Analizi</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><h1>Diyabet Risk Analizi</h1><p>Birkaç soruyu yanıtlayın, tahmini riskinizi görün.</p>
+<nav><a href="/" class="on">Risk Testi</a><a href="/analiz" class="">Veri ve Model</a></nav></header>
+<main>
+<form id="form">
+  <div class="card">
+    <h2>Temel bilgiler</h2>
+    <div class="grid">
+      <label>Yaş<input type="number" name="age" min="18" max="110" required></label>
+      <label>Boy (cm)<input type="number" name="height" min="120" max="230" required></label>
+      <label>Kilo (kg)<input type="number" name="weight" min="30" max="300" step="0.1" required></label>
+    </div>
+    <div class="grid" style="margin-top:12px">
+      <label>Cinsiyet<select name="Sex" required><option value="">Seçin</option><option value="0">Kadın</option><option value="1">Erkek</option></select></label>
+      <label style="grid-column:span 1">Genel sağlığınız<select name="GenHlth" required><option value="">Seçin</option><option value="1">Mükemmel</option><option value="2">Çok iyi</option><option value="3">İyi</option><option value="4">Orta</option><option value="5">Kötü</option></select></label>
+    </div>
+  </div>
+  <div class="card"><h2>Sağlık geçmişi</h2><div id="health"></div></div>
+  <div class="card"><h2>Alışkanlıklar</h2><div id="habits"></div></div>
+  <button>Riskimi hesapla</button>
+  <p id="error" role="alert"></p>
+</form>
+<section class="card" id="result" aria-live="polite">
+  <h2>Tahmini riskiniz</h2>
+  <div id="pct"></div>
+  <div class="bar"><div id="fill"></div></div>
+  <p id="text"></p>
+  <h3>Riskinizi artıran etkenler</h3>
+  <div id="factors"></div>
+  <p class="small">Her satır, yalnızca o cevap farklı olsaydı model tahmininin kaç puan düşeceğini gösterir. Neden-sonuç kanıtı değildir.</p>
+  <h3>Öneriler</h3>
+  <ul id="advice"></ul>
+  <button type="button" class="ghost" onclick="window.print()">Raporu yazdır / PDF kaydet</button>
+</section>
+<section class="card" id="past" hidden><h2>Önceki sonuçlarınız</h2><div id="history"></div><button type="button" class="ghost" id="clear">Geçmişi sil</button></section>
+<p class="small">Bu bir tıbbi teşhis değildir. Yüzde, benzer cevaplar veren kişilerde diyabet veya prediyabet görülme oranının model tahminidir. Veri: Kaggle, ABD BRFSS 2015 anketi (kişilerin kendi beyanı). Kesin sonuç için doktora başvurun.</p>
+</main>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

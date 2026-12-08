@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veri ve Model</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><h1>Veri ve Model</h1><p>{{ rows }} kişilik veriden neler öğrendik?</p>
+<nav><a href="/" class="">Risk Testi</a><a href="/analiz" class="on">Veri ve Model</a></nav></header>
+<main>
+<section class="card">
+<h2>Model karşılaştırması</h2>
+<div class="scroll"><table>
+<tr><th>Model</th><th>AUC</th><th>Doğruluk</th><th>Duyarlılık</th></tr>
+{% for r in results %}<tr><td>{{ r.name }}{% if r.name == best %} ★{% endif %}</td><td>{{ "%.3f"|format(r.auc) }}</td><td>%{{ "%.1f"|format(r.accuracy*100) }}</td><td>%{{ "%.1f"|format(r.recall*100) }}</td></tr>{% endfor %}
+</table></div>
+<p class="small">★ sitede kullanılan model (AUC en yüksek). Duyarlılık: gerçekten diyabetli olanların ne kadarını yakaladığı. Eşik: %{{ "%.1f"|format(average*100) }}.</p>
+</section>
+{% for r in results if r.name == best %}<section class="card">
+<h2>Hata tablosu ({{ best }}, test verisi)</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Tahmin: yok</th><th>Tahmin: var</th></tr>
+<tr><th>Gerçek: yok</th><td>{{ r.matrix[0][0] }}</td><td>{{ r.matrix[0][1] }}</td></tr>
+<tr><th>Gerçek: var</th><td>{{ r.matrix[1][0] }}</td><td>{{ r.matrix[1][1] }}</td></tr>
+</table></div></section>{% endfor %}
+{% for title, items in stats.items() %}<section class="card">
+<h2>{{ title }} diyabet oranı</h2>
+{% for i in items %}<div class="row"><div><span>{{ i.label }}</span><b>%{{ i.rate }}</b></div><div class="bar"><i style="width:{{ i.rate }}%"></i></div></div>{% endfor %}
+</section>{% endfor %}
+</main>
+</body>
+</html>
