@@ -95,6 +95,14 @@ Uygulamada ayrıca model eğitim sürecinden elde edilen istatistiklerin ve anal
 
 ---
 
+<img width="725" height="876" alt="Ekran görüntüsü 2026-12-09 002028" src="https://github.com/user-attachments/assets/061dff0b-7d60-4ed1-83b9-986682fd0bd3" />
+<img width="706" height="902" alt="Ekran görüntüsü 2026-12-09 002124" src="https://github.com/user-attachments/assets/9ae67a53-5cf3-425d-8ff2-7d2a0779bef3" />
+<img width="707" height="862" alt="Ekran görüntüsü 2026-12-09 002222" src="https://github.com/user-attachments/assets/6b67ddd8-64f1-47c4-aebf-aa4c0ce178b9" />
+<img width="1307" height="857" alt="Ekran görüntüsü 2026-12-09 002253" src="https://github.com/user-attachments/assets/92f0bfa3-5a54-4e3e-bfc3-a6ebc5e47300" />
+<img width="702" height="737" alt="Ekran görüntüsü 2026-12-09 002323" src="https://github.com/user-attachments/assets/35763eb1-45d3-4a66-98de-1906c8fcc978" />
+<img width="706" height="690" alt="Ekran görüntüsü 2026-12-09 002401" src="https://github.com/user-attachments/assets/30bfb15f-2075-4249-a56a-0ae45ea29526" />
+<img width="710" height="662" alt="Ekran görüntüsü 2026-12-09 002424" src="https://github.com/user-attachments/assets/cbdacdc8-721a-4802-8552-5dce22323d07" />
+
 ## 🛠️ Kullanılan Teknolojiler
 
 | Teknoloji | Kullanım Amacı |
@@ -334,13 +342,7 @@ Bu nedenle:
 - Kullanıcıların gerçek kişisel sağlık verileri izinsiz paylaşılmamalıdır.
 - Hassas bilgiler herkese açık depolarda tutulmamalıdır.
 
-<img width="725" height="876" alt="Ekran görüntüsü 2026-12-09 002028" src="https://github.com/user-attachments/assets/061dff0b-7d60-4ed1-83b9-986682fd0bd3" />
-<img width="706" height="902" alt="Ekran görüntüsü 2026-12-09 002124" src="https://github.com/user-attachments/assets/9ae67a53-5cf3-425d-8ff2-7d2a0779bef3" />
-<img width="707" height="862" alt="Ekran görüntüsü 2026-12-09 002222" src="https://github.com/user-attachments/assets/6b67ddd8-64f1-47c4-aebf-aa4c0ce178b9" />
-<img width="1307" height="857" alt="Ekran görüntüsü 2026-12-09 002253" src="https://github.com/user-attachments/assets/92f0bfa3-5a54-4e3e-bfc3-a6ebc5e47300" />
-<img width="702" height="737" alt="Ekran görüntüsü 2026-12-09 002323" src="https://github.com/user-attachments/assets/35763eb1-45d3-4a66-98de-1906c8fcc978" />
-<img width="706" height="690" alt="Ekran görüntüsü 2026-12-09 002401" src="https://github.com/user-attachments/assets/30bfb15f-2075-4249-a56a-0ae45ea29526" />
-<img width="710" height="662" alt="Ekran görüntüsü 2026-12-09 002424" src="https://github.com/user-attachments/assets/cbdacdc8-721a-4802-8552-5dce22323d07" />
+
 
 
 
